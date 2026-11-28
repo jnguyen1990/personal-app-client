@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.7
+
+- **Design system pinned to ec6ff29a1a47:** base round seven — grouped sidebar label, page tabs, the status detail page (the steward's read, folded job groups, run notes), a one-row stat strip on phones, goal list rows with the target under the title, wider timeline times.
+
 ## 0.10.6
 
 - **Design system pinned to 17a7ba670441:** upkeep garage cards list their own due work (garage variant A).
